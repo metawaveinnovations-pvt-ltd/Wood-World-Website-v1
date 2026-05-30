@@ -1,0 +1,6 @@
+{
+  "name": "Wood World Interiors",
+  "description": "Luxury bespoke hardwood furniture, detailed seasoning specs, interactive swatches, multi-currency payment options, and AI consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
